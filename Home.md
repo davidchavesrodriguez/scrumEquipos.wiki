@@ -1,7 +1,8 @@
 Bienvenidos a la wiki de scrumEquipos! :smile: 
 
 Este es nuestro diagrama de clases:
-![DiagramaClases_page-0001](https://github.com/davidchavesrodriguez/scrumEquipos/assets/114486624/883a375e-89bd-48c3-9688-cc01a9472349)
+![Captura de pantalla de 2023-05-16 17-48-26](https://github.com/davidchavesrodriguez/scrumEquipos/assets/114486624/23503617-75ae-44ba-96c2-cf832d058ee0)
+
 ***
 Aquí está el diagrama de casos de uso: 
 ![CasosUso](https://github.com/davidchavesrodriguez/scrumEquipos/assets/114486624/448dca99-9a09-4b67-9cfb-703bc54cbed2)
